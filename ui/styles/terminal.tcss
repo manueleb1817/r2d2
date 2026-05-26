@@ -1,0 +1,254 @@
+/* ── Global ─────────────────────────────────────────────────── */
+Screen {
+    background: #0d0d0d;
+    color: #c9d1d9;
+}
+
+/* ── Stats Bar ───────────────────────────────────────────────── */
+#stats-bar {
+    height: 3;
+    background: #161b22;
+    border-bottom: solid #30363d;
+    padding: 0 2;
+    layout: horizontal;
+    align: left middle;
+}
+
+.stat-item {
+    width: auto;
+    padding: 0 3;
+    color: #8b949e;
+}
+
+.stat-value {
+    color: #58a6ff;
+    text-style: bold;
+}
+
+/* ── Pipeline Steps ──────────────────────────────────────────── */
+#pipeline-steps {
+    height: 3;
+    background: #0d1117;
+    border-bottom: solid #21262d;
+    padding: 0 1;
+    layout: horizontal;
+    align: left middle;
+}
+
+.step-label {
+    width: auto;
+    padding: 0 2;
+    color: #484f58;
+}
+
+.step-pending {
+    color: #484f58;
+}
+
+.step-running {
+    color: #d29922;
+    text-style: bold;
+}
+
+.step-done {
+    color: #3fb950;
+    text-style: bold;
+}
+
+.step-error {
+    color: #f85149;
+    text-style: bold;
+}
+
+/* ── Main Content ────────────────────────────────────────────── */
+#main-content {
+    layout: horizontal;
+    height: 1fr;
+}
+
+/* ── Log Panel ───────────────────────────────────────────────── */
+#log-panel {
+    width: 42%;
+    border-right: solid #21262d;
+}
+
+#log-panel RichLog {
+    height: 1fr;
+    scrollbar-color: #30363d;
+    scrollbar-background: #0d0d0d;
+}
+
+#log-title {
+    height: 1;
+    background: #161b22;
+    color: #8b949e;
+    padding: 0 2;
+    border-bottom: solid #21262d;
+}
+
+/* ── Results Panel ───────────────────────────────────────────── */
+#results-panel {
+    width: 58%;
+}
+
+#results-title {
+    height: 1;
+    background: #161b22;
+    color: #8b949e;
+    padding: 0 2;
+    border-bottom: solid #21262d;
+}
+
+#prop-table {
+    height: 1fr;
+}
+
+#prop-table DataTable {
+    height: 1fr;
+    scrollbar-color: #30363d;
+    scrollbar-background: #0d0d0d;
+}
+
+/* ── Detail Screen ───────────────────────────────────────────── */
+DetailScreen {
+    align: center middle;
+}
+
+#detail-dialog {
+    width: 80%;
+    height: 85%;
+    background: #161b22;
+    border: solid #30363d;
+    padding: 1 2;
+}
+
+#detail-title {
+    text-style: bold;
+    color: #58a6ff;
+    padding-bottom: 1;
+    border-bottom: solid #21262d;
+}
+
+#detail-body {
+    height: 1fr;
+    overflow-y: scroll;
+    padding: 1 0;
+}
+
+.detail-section-title {
+    color: #8b949e;
+    text-style: bold;
+    padding-top: 1;
+}
+
+.detail-row {
+    padding: 0 0;
+    color: #c9d1d9;
+}
+
+.detail-highlight {
+    color: #3fb950;
+    text-style: bold;
+}
+
+#detail-logs DataTable {
+    height: auto;
+    max-height: 10;
+}
+
+#detail-footer {
+    height: 3;
+    layout: horizontal;
+    align: right middle;
+    border-top: solid #21262d;
+    padding: 0 1;
+    width: 1fr;
+}
+
+/* ── Bet Modal ───────────────────────────────────────────────── */
+BetModal {
+    align: center middle;
+}
+
+#bet-dialog {
+    width: 70;
+    height: auto;
+    background: #161b22;
+    border: solid #238636;
+    padding: 1 2;
+}
+
+#bet-title {
+    text-style: bold;
+    color: #3fb950;
+    padding-bottom: 1;
+}
+
+#bet-amount-row {
+    layout: horizontal;
+    height: 3;
+    align: left middle;
+    padding: 1 0;
+}
+
+#bet-amount-label {
+    width: 14;
+    color: #8b949e;
+}
+
+#bet-amount-input {
+    width: 18;
+    border: solid #30363d;
+}
+
+#bet-footer {
+    layout: horizontal;
+    height: 3;
+    align: right middle;
+    padding-top: 1;
+    border-top: solid #21262d;
+}
+
+/* ── History Screen ──────────────────────────────────────────── */
+HistoryScreen {
+    background: #0d0d0d;
+}
+
+#history-header {
+    height: 3;
+    background: #161b22;
+    border-bottom: solid #30363d;
+    padding: 0 2;
+    align: left middle;
+    color: #58a6ff;
+    text-style: bold;
+}
+
+#history-table {
+    height: 1fr;
+}
+
+/* ── Buttons ─────────────────────────────────────────────────── */
+Button {
+    margin: 0 1;
+    min-width: 12;
+}
+
+Button.primary {
+    background: #238636;
+    color: #ffffff;
+    border: none;
+}
+
+Button.secondary {
+    background: #21262d;
+    color: #8b949e;
+    border: solid #30363d;
+}
+
+/* ── No-data placeholder ─────────────────────────────────────── */
+#no-data {
+    align: center middle;
+    color: #484f58;
+    height: 1fr;
+}

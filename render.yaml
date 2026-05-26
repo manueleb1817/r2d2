@@ -1,0 +1,32 @@
+services:
+  - type: web                        # "web" en vez de "worker" — Render asigna URL pública
+    name: nba-props-scheduler
+    runtime: python
+    region: oregon                   # us-west — más cerca de servidores NBA API
+    plan: free                       # cambiar a "starter" si necesitas más RAM
+    buildCommand: pip install -r requirements.txt
+    startCommand: python scheduler.py
+    healthCheckPath: /ping           # Render verifica que el servicio está vivo aquí
+    envVars:
+      # --- Base de datos ---
+      - key: MONGO_URI
+        sync: false                  # se configura manualmente en el dashboard de Render
+      - key: MONGO_USER
+        sync: false
+      - key: MONGO_PASSWORD
+        sync: false
+      # --- APIs externas ---
+      - key: ODDS_API_KEY
+        sync: false
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      # --- Telegram ---
+      - key: TELEGRAM_TOKEN
+        sync: false
+      - key: TELEGRAM_CHAT_ID
+        sync: false
+      # --- Bankroll ---
+      - key: BANKROLL
+        value: "1000"
+      # --- Self-ping: Render inyecta RENDER_EXTERNAL_URL automáticamente ---
+      # No hace falta configurarla manualmente
